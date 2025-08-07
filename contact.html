@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تواصل معنا</title>
+  <!-- ربط Font Awesome للأيقونات -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      direction: rtl;
+      background-color: #fdf8f3; /* لون خلفية ناعم */
+      padding: 20px;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: #5c3a1a; /* بني غامق */
+    }
+
+    .contact-info {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 30px;
+    }
+
+    .contact-card {
+      background-color: #fffaf5;
+      border-radius: 10px;
+      padding: 20px;
+      width: 250px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      border: 1px solid #e0d5c3;
+    }
+
+    .contact-card:hover {
+      transform: scale(1.05);
+    }
+
+    .contact-card i {
+      font-size: 32px;
+      color: #8b5e3c; /* بني متوسط */
+      margin-bottom: 10px;
+    }
+
+    .contact-card h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #5c3a1a; /* بني غامق */
+    }
+
+    .contact-card p {
+      font-size: 16px;
+      color: #3d2b1f; /* بني أغمق للنصوص */
+      margin: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- تواصل معنا -->
+  <section class="contact">
+    <h2 class="section-title">تواصل معنا</h2>
+    <div class="contact-info">
+      <div class="contact-card">
+        <i class="fas fa-phone"></i>
+        <h3>الهاتف</h3>
+        <p>+966 500000000</p>
+      </div>
+      
+      <div class="contact-card">
+        <i class="fas fa-envelope"></i>
+        <h3>البريد الإلكتروني</h3>
+        <p>info@readingclub.com</p>
+      </div>
+      
+      <div class="contact-card">
+        <i class="fas fa-map-marker-alt"></i>
+        <h3>الموقع</h3>
+        <p>الرياض، حي الصحافة</p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

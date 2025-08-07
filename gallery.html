@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>معرض الصور</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f5f5;
+      direction: rtl;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    .images {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .gallery-item {
+      width: 250px;
+      height: 250px;
+      overflow: hidden;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .gallery-item:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <section class="gallery">
+    <h2 class="section-title">معرض الصور</h2>
+    <div class="images">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="لقاءات النادي">
+      </div>
+      <div class="gallery-item">
+        <img src="https://www.ircica.org/wp-content/uploads/1980/01/library-al-farabi-digital-library-1.jpg" alt="ورش عمل">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="مكتبة النادي">
+      </div>
+      <div class="gallery-item">
+        <img src="https://vid.alarabiya.net/images/2018/02/11/94ef65df-e105-4db1-968c-c27ce19742a4/94ef65df-e105-4db1-968c-c27ce19742a4.JPG?crop=1:1&width=1000" alt="مناقشات">
+      </div>
+       <div class="gallery-item">
+        <img src="https://www.makkahnews.sa/wp-content/uploads/2025/06/c3931d1a-509e-4166-a157-9adb026f6e91.jpeg" alt="مناقشات">
+      </div>
+       <div class="gallery-item">
+        <img src="https://www.makkahnews.sa/wp-content/uploads/2025/06/c3931d1a-509e-4166-a157-9adb026f6e91.jpeg" alt="مناقشات">
+      </div>
+      <div class="gallery-item">
+        <img src="https://scth.scene7.com/is/image/scth/king-fahad-Iibrary-en-1:crop-760x570?defaultImage=king-fahad-Iibrary-en-1" alt="مناقشات">
+      </div>
+      
+
+      </div>
+       
+    </div>
+  </section>
+
+</body>
+</html>
